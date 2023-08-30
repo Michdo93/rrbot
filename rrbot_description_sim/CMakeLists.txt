@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 2.8.3)
-project(rrbot_description)
+project(rrbot_description_sim)
 
 find_package(catkin REQUIRED)
 
